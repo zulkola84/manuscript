@@ -222,10 +222,10 @@ body[data-mode=conference]{--brand:#17989a;--act:#0b6668;--deep:#123f4a;--tint:#
     <div class="status" id="status"></div></div>
   <div class="panel"><h2>Key phrases</h2>
     <div class="status">Titles and points are built from these. Check the ones taken from your notes.</div>
-    <label for="kT">Topic</label><input type="text" id="kT" placeholder="e.g. a pickleball paddle">
-    <label for="kF">Factor you change</label><input type="text" id="kF" placeholder="e.g. core thickness and face material"><div class="chips sg" id="sF"></div>
-    <label for="kR">Response you measure</label><input type="text" id="kR" placeholder="e.g. peak von Mises stress"><div class="chips sg" id="sR"></div>
-    <label for="kG">Gap: what earlier studies left out</label><input type="text" id="kG" placeholder="e.g. off-centre impact"><div class="chips sg" id="sG"></div>
+    <label for="kT">Topic</label><input type="text" id="kT" placeholder="e.g. a bicycle helmet">
+    <label for="kF">Factor you change</label><input type="text" id="kF" placeholder="e.g. liner thickness and foam material"><div class="chips sg" id="sF"></div>
+    <label for="kR">Response you measure</label><input type="text" id="kR" placeholder="e.g. peak acceleration"><div class="chips sg" id="sR"></div>
+    <label for="kG">Gap: what earlier studies left out</label><input type="text" id="kG" placeholder="e.g. oblique impact"><div class="chips sg" id="sG"></div>
     <label for="kN">Novelty: your new method or approach</label><input type="text" id="kN">
     <label for="type">Study type</label><select id="type"><option value="sim">Simulation / FEA</option><option value="exp">Experimental</option><option value="ml">Machine learning</option><option value="rev">Review</option></select>
     <label for="journal" id="jlab">Target journal (optional)</label><input type="text" id="journal"></div>
@@ -310,7 +310,7 @@ const D={
 'Points, in order':'Isi, mengikut turutan','+ Point':'+ Isi','Reset points':'Set semula isi','Earlier studies to compare with':'Kajian lepas untuk dibandingkan','Literature you can cite':'Literatur yang boleh dirujuk','Show other notes':'Tunjuk nota lain','No matching note in your literature for this paragraph.':'Tiada nota literatur yang sepadan untuk perenggan ini.','Ideas':'Idea','Your own paragraph':'Perenggan anda sendiri','Copy grammar-check prompt':'Salin prompt semakan tatabahasa','Paste it into Claude. It asks for grammar fixes only, in your style.':'Tampal dalam Claude. Ia meminta pembetulan tatabahasa sahaja, mengikut gaya anda.','Paste the corrected version and compare':'Tampal versi yang dibetulkan dan bandingkan','Skipped.':'Dilangkau.','You wrote text for a paragraph that is no longer in this section. It is kept here so nothing is lost.':'Anda telah menulis teks untuk perenggan yang tiada lagi dalam bahagian ini. Teks itu disimpan di sini supaya tidak hilang.','[Write your own point].':'[Tulis isi anda sendiri].',
 'Declarations':'Pengisytiharan','References':'Rujukan','No literature loaded.':'Tiada literatur dimuat naik.','Sources in your notes. Check each one and use the required reference style.':'Sumber dalam nota anda. Semak setiap satu dan guna gaya rujukan yang ditetapkan.',"The journal's own author guidelines always decide.":'Garis panduan pengarang jurnal sentiasa menjadi keutamaan.','The conference template always decides.':'Templat konferens sentiasa menjadi keutamaan.',
 'Copied':'Disalin','Copy was blocked':'Salinan disekat','Write your paragraph first':'Tulis perenggan anda dahulu',
-'Write here in your own words, using the points above.':'Tulis di sini dengan ayat sendiri, berpandukan isi di atas.','Paste the corrected paragraph here.':'Tampal perenggan yang dibetulkan di sini.','Corrected paragraph':'Perenggan yang dibetulkan','Remove point':'Buang isi','Paste your notes':'Tampal nota anda','e.g. a pickleball paddle':'cth. raket pickleball','e.g. core thickness and face material':'cth. ketebalan teras dan bahan muka','e.g. peak von Mises stress':'cth. tegasan von Mises maksimum','e.g. off-centre impact':'cth. hentaman luar pusat'
+'Write here in your own words, using the points above.':'Tulis di sini dengan ayat sendiri, berpandukan isi di atas.','Paste the corrected paragraph here.':'Tampal perenggan yang dibetulkan di sini.','Corrected paragraph':'Perenggan yang dibetulkan','Full name':'Nama penuh','Department, University, Postcode, City, Country':'Jabatan, Universiti, Poskod, Bandar, Negara','name@university.edu':'nama@universiti.edu','Remove point':'Buang isi','Paste your notes':'Tampal nota anda','e.g. a bicycle helmet':'cth. topi keledar basikal','e.g. liner thickness and foam material':'cth. ketebalan pelapik dan bahan busa','e.g. peak acceleration':'cth. pecutan maksimum','e.g. oblique impact':'cth. hentaman serong'
 };
 const BB={'your topic':'topik anda','factor you change':'faktor yang diubah','response you measure':'hasil yang diukur','what earlier studies left out':'apa yang tertinggal dalam kajian lepas','main reason':'sebab utama','application or industry':'aplikasi atau industri','the problem you want to solve':'masalah yang ingin diselesaikan','effect on users, cost or safety':'kesan kepada pengguna, kos atau keselamatan','main focus of earlier work':'fokus utama kajian lepas','what we still cannot know':'perkara yang masih belum dapat diketahui','test data or published data':'data ujian atau data terbitan','the check that was missing':'semakan yang tertinggal','trend found by others':'trend daripada kajian lain','test condition, range or method':'keadaan ujian, julat atau kaedah','current practice':'amalan semasa','type of guidance':'jenis panduan','software or equipment, with version':'perisian atau peralatan, dengan versi','CAD software':'perisian CAD','dimensions with units':'dimensi dengan unit','material model':'model bahan','source':'sumber','element type':'jenis unsur','size':'saiz','supports and loads':'sokongan dan beban','number':'bilangan','Number':'Bilangan','value':'nilai','lowest':'nilai terendah','highest':'nilai tertinggi','how it was applied':'cara ia dikenakan','location or time':'lokasi atau masa','criterion':'kriteria','limit or rule':'had atau peraturan','reason':'sebab','material':'bahan','machine or sensor':'mesin atau penderia','method':'kaedah','levels':'aras','instrument':'alat ukur','statistical test':'ujian statistik','steps':'langkah','algorithm and settings':'algoritma dan tetapan','metrics':'metrik','baseline model':'model asas','how it was added to the data':'cara ia dimasukkan ke dalam data','databases':'pangkalan data','keywords':'kata kunci','year':'tahun','date':'tarikh','tool':'alat penilaian','theme':'tema','value with unit':'nilai dengan unit','location':'lokasi','reference data':'data rujukan','consistent or not consistent':'konsisten atau tidak konsisten','condition':'keadaan','settings':'tetapan','metric and value':'metrik dan nilai','did or did not':'telah atau tidak','weakness':'kelemahan','increased or decreased':'meningkat atau menurun','factor':'faktor','physical or logical reason':'sebab fizikal atau logik','setting or design':'tetapan atau reka bentuk','benefit':'kelebihan','drawback':'kekurangan','user':'pengguna','purpose':'tujuan','range or condition':'julat atau keadaan','main message':'mesej utama','earlier study':'kajian lepas','point':'perkara','limitation':'batasan','higher or lower':'lebih tinggi atau lebih rendah','second theme':'tema kedua','finding':'dapatan','different method':'kaedah berbeza','what is still not settled':'perkara yang belum selesai','setting':'tetapan','assumption':'andaian','link':'kaitan','what is new':'perkara baharu','main limitation':'batasan utama','next step':'langkah seterusnya','condition not covered here':'keadaan yang belum dikaji di sini','clear recommendation':'cadangan yang jelas','main result':'hasil utama','Best setting':'Tetapan terbaik'};
 const RD={};Object.keys(D).forEach(k=>{if(!RD[D[k]])RD[D[k]]=k});
@@ -626,7 +626,7 @@ function objText(o,st){
 function defaultObjs(mode){return STAGES.slice(0,MODES[mode].nObj).map(s=>({id:s,stage:s,custom:false,text:''}))}
 
 /* suggestions for key phrases, taken from the notes */
-const RESP=['peak von mises stress','von mises stress','peak stress','stress','strain','deflection','displacement','deformation','natural frequency','fatigue life','crack growth rate','contact force','impact force','peak force','contact time','coefficient of restitution','stiffness','strength','energy absorption','ball speed','accuracy','sensitivity','f1-score','temperature rise','wear rate','efficiency'];
+const RESP=['peak acceleration','peak von mises stress','von mises stress','peak stress','stress','strain','deflection','displacement','deformation','natural frequency','fatigue life','crack growth rate','contact force','impact force','peak force','contact time','coefficient of restitution','stiffness','strength','energy absorption','ball speed','accuracy','sensitivity','f1-score','temperature rise','wear rate','efficiency'];
 const FACT_TAIL='thickness|density|stiffness|speed|velocity|angle|layup|diameter|length|width|height|temperature|pressure|roughness|load|frequency|position|location|modulus|porosity|spacing|concentration|sampling rate|window size';
 function trimPhrase(s){
   s=s.replace(/\bvon mises\b/gi,'von Mises');
@@ -908,58 +908,58 @@ function draftOnly(st,secs){
 }
 const SAMPLE=`# PAPER PLAN
 (fictitious entries for testing only)
-- Topic: a pickleball paddle || BM: raket pickleball
-- Factor: core thickness and impact speed || BM: ketebalan teras dan kelajuan hentaman
-- Response: peak von Mises stress || BM: tegasan von Mises maksimum
-- Gap phrase: off-centre impact || BM: hentaman luar pusat
+- Topic: a bicycle helmet || BM: topi keledar basikal
+- Factor: liner thickness and impact speed || BM: ketebalan pelapik dan kelajuan hentaman
+- Response: peak acceleration || BM: pecutan maksimum
+- Gap phrase: oblique impact || BM: hentaman serong
 - Novelty phrase: parametric finite element model || BM: model unsur terhingga parametrik
 - Study type: simulation
-- Keywords: pickleball paddle; finite element; core thickness; off-centre impact || BM: raket pickleball; unsur terhingga; ketebalan teras; hentaman luar pusat
-- Gap statement: Few of these papers studied off-centre impact together with core thickness. || BM: Tidak banyak kertas ini yang mengkaji hentaman luar pusat bersama ketebalan teras.
-- Novelty statement: This study includes off-centre impact in one parametric model. || BM: Kajian ini mengambil kira hentaman luar pusat dalam satu model parametrik.
-- Novelty statement: It shows how core thickness changes the stress at each impact point. || BM: Ia menunjukkan bagaimana ketebalan teras mengubah tegasan pada setiap titik hentaman.
-- Title gap: Effect of off-centre impact on the peak stress of a pickleball paddle || BM: Kesan hentaman luar pusat terhadap tegasan maksimum raket pickleball
-- Title novelty: Parametric finite element model of a pickleball paddle with different core thicknesses || BM: Model unsur terhingga parametrik bagi raket pickleball dengan ketebalan teras berbeza
-- Title both: Combined effect of core thickness and off-centre impact on a pickleball paddle || BM: Kesan gabungan ketebalan teras dan hentaman luar pusat terhadap raket pickleball
+- Keywords: bicycle helmet; finite element; liner thickness; oblique impact || BM: topi keledar basikal; unsur terhingga; ketebalan pelapik; hentaman serong
+- Gap statement: Few of these papers studied oblique impact together with liner thickness. || BM: Tidak banyak kertas ini yang mengkaji hentaman serong bersama ketebalan pelapik.
+- Novelty statement: This study includes oblique impact in one parametric model. || BM: Kajian ini mengambil kira hentaman serong dalam satu model parametrik.
+- Novelty statement: It shows how liner thickness changes the acceleration at each impact point. || BM: Ia menunjukkan bagaimana ketebalan pelapik mengubah pecutan pada setiap titik hentaman.
+- Title gap: Effect of oblique impact on the peak acceleration of a bicycle helmet || BM: Kesan hentaman serong terhadap pecutan maksimum topi keledar basikal
+- Title novelty: Parametric finite element model of a bicycle helmet with different liner thicknesses || BM: Model unsur terhingga parametrik bagi topi keledar basikal dengan ketebalan pelapik berbeza
+- Title both: Combined effect of liner thickness and oblique impact on a bicycle helmet || BM: Kesan gabungan ketebalan pelapik dan hentaman serong terhadap topi keledar basikal
 
 ## OBJECTIVES
-1. To develop a finite element model of a pickleball paddle. || BM: Untuk membangunkan model unsur terhingga bagi raket pickleball.
+1. To develop a finite element model of a bicycle helmet. || BM: Untuk membangunkan model unsur terhingga bagi topi keledar basikal.
 2. To check the model against published drop test data. || BM: Untuk menyemak model dengan data ujian jatuhan yang telah diterbitkan.
-3. To determine the effect of core thickness and off-centre impact on the peak stress. || BM: Untuk menentukan kesan ketebalan teras dan hentaman luar pusat terhadap tegasan maksimum.
-4. To recommend a suitable core thickness. || BM: Untuk mencadangkan ketebalan teras yang sesuai.
+3. To determine the effect of liner thickness and oblique impact on the peak acceleration. || BM: Untuk menentukan kesan ketebalan pelapik dan hentaman serong terhadap pecutan maksimum.
+4. To recommend a suitable liner thickness. || BM: Untuk mencadangkan ketebalan pelapik yang sesuai.
 
 ## SENTENCE BLANKS
 - main reason: it must be light and strong || BM: ia perlu ringan dan kuat
-- application or industry: sports and recreation || BM: sukan dan rekreasi
-- main focus of earlier work: impact at the centre of the paddle || BM: hentaman di tengah raket
+- application or industry: road and leisure cycling || BM: kayuhan jalan raya dan riadah
+- main focus of earlier work: impact at the top of the helmet || BM: hentaman di bahagian atas topi keledar
 - test data or published data: published drop test data || BM: data ujian jatuhan yang telah diterbitkan
 
 ## MY METHOD
-- Method 1: The paddle was modelled with shell elements. || BM: Raket dimodelkan dengan unsur cangkerang.
+- Method 1: The helmet was modelled with shell elements. || BM: Topi keledar dimodelkan dengan unsur cangkerang.
 - Method 1: The mesh size was 1 mm. || BM: Saiz jaringan ialah 1 mm.
 
 # LITERATURE
 ## Alpha 2021
 Authors: Alpha, A.; Bravo, B.; Charlie, C.
 Year: 2021
-- Background: Composite paddles are widely used because they are light and strong. || BM: Raket komposit digunakan secara meluas kerana ringan dan kuat.
+- Background: Foam helmets are widely used because they are light and strong. || BM: Topi keledar busa digunakan secara meluas kerana ringan dan kuat.
 - Method: A finite element model was built in Abaqus with 1 mm shell elements. || BM: Model unsur terhingga dibina dalam Abaqus dengan unsur cangkerang 1 mm.
-- Result: Peak von Mises stress increased by 18% when impact speed rose from 20 to 30 m/s. || BM: Tegasan von Mises maksimum meningkat 18% apabila kelajuan hentaman naik daripada 20 kepada 30 m/s.
-- Gap: The study ignored off-centre impact, which limits its practical value. || BM: Kajian ini tidak mengambil kira hentaman luar pusat.
+- Result: Peak acceleration increased by 18% when impact speed rose from 5 to 7 m/s. || BM: Pecutan maksimum meningkat 18% apabila kelajuan hentaman naik daripada 5 kepada 7 m/s.
+- Gap: The study ignored oblique impact, which limits its practical value. || BM: Kajian ini tidak mengambil kira hentaman serong.
 
 ## Delta 2022
 Authors: Delta, D.; Echo, E.
 Year: 2022
-- Result: A denser core density reduced the deflection by 12%. || BM: Teras yang lebih tumpat mengurangkan pesongan sebanyak 12%.
+- Result: A denser foam density reduced the deflection by 12%. || BM: Pelapik yang lebih tumpat mengurangkan pesongan sebanyak 12%.
 - Validation: The model was validated against drop test data with an error below 5%. || BM: Model disahkan dengan data ujian jatuhan dengan ralat di bawah 5%.
 - Limitation: Temperature effects were neglected. || BM: Kesan suhu tidak diambil kira.
 
 ## Foxtrot 2020
 Authors: Foxtrot, F.
 Year: 2020
-- Result: A larger core thickness reduced the peak von Mises stress but increased the mass. || BM: Teras yang lebih tebal mengurangkan tegasan von Mises maksimum tetapi menambah jisim.
-- Method: The handle was clamped and the ball was given an initial velocity of 25 m/s. || BM: Pemegang diapit dan bola diberi halaju awal 25 m/s.
-- Implication: The findings can guide designers to choose a suitable core thickness. || BM: Dapatan ini boleh membantu pereka memilih ketebalan teras yang sesuai.
+- Result: A larger liner thickness reduced the peak acceleration but increased the mass. || BM: Pelapik yang lebih tebal mengurangkan pecutan maksimum tetapi menambah jisim.
+- Method: The helmet was dropped with an initial velocity of 6 m/s. || BM: Topi keledar dijatuhkan dengan halaju awal 6 m/s.
+- Implication: The findings can guide designers to choose a suitable liner thickness. || BM: Dapatan ini boleh membantu pereka memilih ketebalan pelapik yang sesuai.
 - Future work: Fatigue loading should be investigated further. || BM: Beban lesu perlu dikaji dengan lebih lanjut.
 
 | Study | Method | Result |
@@ -1007,8 +1007,8 @@ OUTPUT
 Use the format below for the file literature.md. Do not add other text inside the file. Keep the headings and the English labels exactly as shown, because my app reads them. Replace the text in < >.
 
 # PAPER PLAN
-- Topic: <short noun phrase, such as "a pickleball paddle"> || BM: <translation>
-- Factor: <one or two factors, such as "core thickness and impact speed"> || BM: <translation>
+- Topic: <short noun phrase, such as "a bicycle helmet"> || BM: <translation>
+- Factor: <one or two factors, such as "liner thickness and impact speed"> || BM: <translation>
 - Response: <one measured result, without "the"> || BM: <translation>
 - Gap phrase: <what earlier studies left out, 2 to 6 words> || BM: <translation>
 - Novelty phrase: <my new method or approach, 2 to 6 words, without "a"> || BM: <translation>
@@ -1147,7 +1147,7 @@ function applyPlan(st,p){
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const KEY='publicationPlanner.v3';
-const ME={name:'Zulkifli Ahmad',affil:'Faculty of Mechanical and Automotive Engineering Technology, Universiti Malaysia Pahang Al-Sultan Abdullah, 26600, Pekan, Pahang, Malaysia',email:'kifli@umpsa.edu.my',corr:true};
+const ME={name:'',affil:'',email:'',corr:true};
 function fresh(){return {v:3,mode:'elsevier',type:'sim',journal:'',ppp:5,spell:'uk',style:'',key:{T:'',F:'',R:'',G:'',N:''},authors:[Object.assign({},ME)],objs:defaultObjs('elsevier'),n:{},autoN:true,title:'',titlePick:'',tseed:0,kw:null,edits:{},seeds:{},drafts:{},litText:'',litName:'',hide:false,lang:'en',keyBM:{T:'',F:'',R:'',G:'',N:''},plan:null,fill:{},fillBM:{},titleAuto:false}}
 let st=fresh(),lit=null,secs={},sug={G:[],F:[],R:[]},ready=false;
 let saveFail=false;
@@ -1191,18 +1191,18 @@ function side(){
 }
 function authorsUI(){
   $('#authors').innerHTML=st.authors.map((a,i)=>`<div class="au"><div class="auh"><b>${L2('Author','Pengarang')} ${i+1}</b><span><button class="ic" data-a="aup" data-i="${i}" ${i?'':'disabled'} aria-label="Move author ${i+1} up">↑</button><button class="ic" data-a="adn" data-i="${i}" ${i<st.authors.length-1?'':'disabled'} aria-label="Move author ${i+1} down">↓</button><button class="ic" data-a="adel" data-i="${i}" ${st.authors.length>1?'':'disabled'} aria-label="Remove author ${i+1}">×</button></span></div>
-  <label for="an${i}">Name</label><input type="text" id="an${i}" data-au="name" data-i="${i}" value="${esc(a.name)}">
-  <label for="aa${i}">Affiliation (one per line)</label><textarea id="aa${i}" data-au="affil" data-i="${i}">${esc(a.affil)}</textarea>
-  <label for="ae${i}">Email</label><input type="text" id="ae${i}" data-au="email" data-i="${i}" value="${esc(a.email)}">
+  <label for="an${i}">Name</label><input type="text" id="an${i}" data-au="name" data-i="${i}" placeholder="Full name" value="${esc(a.name)}">
+  <label for="aa${i}">Affiliation (one per line)</label><textarea id="aa${i}" data-au="affil" data-i="${i}" placeholder="Department, University, Postcode, City, Country">${esc(a.affil)}</textarea>
+  <label for="ae${i}">Email</label><input type="text" id="ae${i}" data-au="email" data-i="${i}" placeholder="name@university.edu" value="${esc(a.email)}">
   <label class="ck"><input type="checkbox" data-au="corr" data-i="${i}" ${a.corr?'checked':''}> Corresponding author</label></div>`).join('');
 }
 /* ---- main ---- */
 const blanks=t=>esc(t).replace(/\[[^\]]+\]/g,m=>`<mark>${m}</mark>`);
 function frontHtml(){
   const af=affils(st.authors);
-  return `<p class="authors">${st.authors.map(a=>`${esc(a.name||'Author name')}<sup>${esc(af.mark(a).join(','))}${a.corr?(af.mark(a).length?',*':'*'):''}</sup>`).join(', ')}</p>`+
+  return `<p class="authors">${st.authors.map(a=>`${esc(a.name||L2('Author name','Nama pengarang'))}<sup>${esc(af.mark(a).join(','))}${a.corr?(af.mark(a).length?',*':'*'):''}</sup>`).join(', ')}</p>`+
    af.L.map((x,i)=>`<div class="affil"><sup>${String.fromCharCode(97+i)}</sup> ${esc(x)}</div>`).join('')+
-   st.authors.filter(a=>a.corr).map(a=>`<div class="corr">* ${tr('Corresponding author')}: ${esc(a.name)}. ${tr('Email')}: ${esc(a.email||'[email]')}</div>`).join('')+
+   st.authors.filter(a=>a.corr).map(a=>`<div class="corr">* ${tr('Corresponding author')}: ${esc(a.name||L2('Author name','Nama pengarang'))}. ${tr('Email')}: ${esc(a.email||'[email]')}</div>`).join('')+
    (st.authors.some(a=>!a.corr&&a.email)?`<div class="corr">${tr('Email')}: ${st.authors.filter(a=>!a.corr&&a.email).map(a=>esc(a.email)+' ('+esc(a.name)+')').join(', ')}</div>`:'');
 }
 function diffHtml(d){return wdiff(d.text,d.fixed).map(([o,w])=>o==='='?esc(w):o==='-'?`<del>${esc(w)}</del>`:`<ins>${esc(w)}</ins>`).join(' ')}
